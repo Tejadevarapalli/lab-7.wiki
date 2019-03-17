@@ -52,3 +52,19 @@ Source-Code:
 
 ![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/mongodb.PNG)
 
+**CONTRIBUTIONS**:
+
+**Rahul Dhamerla**:
+
+1.Implemented Add and listing functionalities.
+
+2.Documentation and helped in MongoDB database storage.
+
+
+**Teja Devarapalli**:
+
+1.Created a MongoDB account and setup the connection. 
+
+2.Implemented Update and remove functionalities.
+
+3.Documentation.
