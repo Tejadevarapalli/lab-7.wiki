@@ -4,13 +4,14 @@
 **TEAM ID**: 5-2
 
 **TEAM MEMBERS**: TEJA DEVARAPALLI - 5
+
 	          RAHUL DHAMERLA - 7
 
 **ASSIGNMENT**: Should include both wiki link and a 2-minute video link about the work done
 
 •Understand the use case.
 
-•Apply what you have learnt by creating a new CRUD operation for Customers data with some fields like customer_id, customer_name, customer_email etc. Create rest api’s using NodeJS for adding a new customer, listing all the customers ,updating a customer and deleting a customer.
+•Apply what you have learnt by creating a new CRUD operation for Customers data with some fields like customer_id, customer_name, customer_email etc. Create rest API's using NodeJS for adding a new customer, listing all the customers ,updating a customer and deleting a customer.
 
 •UI is needed.
 
@@ -31,6 +32,7 @@
 
 •	Written the code for Adding customer, editing customer and deleting customer.
 
+Source-Code:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customer-edit.PNG)
 ![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customer_component.PNG)
 ![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customer.PNG)
@@ -39,7 +41,15 @@
 ![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/route_customer.PNG)
 
 **OUTPUT**:
+-This is the landing page where it lists the details of the customer.
+
 ![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customer-create.PNG)
+
+-This is the page where the customer can enter the details like Customer-id,customer-name and customer email.
+
 ![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customerspage.PNG)
+
+-This is the real time database where the customer details are stored.
+
 ![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/mongodb.PNG)
 
