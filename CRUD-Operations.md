@@ -4,7 +4,7 @@
 **TEAM ID**: 5-2
 
 **TEAM MEMBERS**: TEJA DEVARAPALLI - 5
-	      RAHUL DHAMERLA - 7
+	          RAHUL DHAMERLA - 7
 
 **ASSIGNMENT**: Should include both wiki link and a 2-minute video link about the work done
 
@@ -29,5 +29,17 @@
 
 •	Create an angular project “Customer details”
 
-•	
+•	Written the code for Adding customer, editing customer and deleting customer.
+
+![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customer-edit.PNG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customer_component.PNG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customer.PNG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/app_js.PNG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customer_js.PNG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/route_customer.PNG)
+
+**OUTPUT**:
+![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customer-create.PNG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customerspage.PNG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/mongodb.PNG)
 
