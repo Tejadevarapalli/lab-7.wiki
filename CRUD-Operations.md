@@ -3,9 +3,8 @@
 
 **TEAM ID**: 5-2
 
-**TEAM MEMBERS**: TEJA DEVARAPALLI - 5
-
-	          RAHUL DHAMERLA - 7
+**TEAM MEMBERS**: TEJA DEVARAPALLI -5
+                  RAHUL DHAMERLA - 7
 
 **ASSIGNMENT**: Should include both wiki link and a 2-minute video link about the work done
 
