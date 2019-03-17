@@ -48,6 +48,8 @@ Source-Code:
 
 ![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customerspage.PNG)
 
+![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/customer-id.PNG)
+
 -This is the real time database where the customer details are stored.
 
 ![](https://raw.githubusercontent.com/Tejadevarapalli/lab-7/master/pics/mongodb.PNG)
